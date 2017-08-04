@@ -19,4 +19,6 @@ install dependencies into your virtual environment
 * `pip install -r requirements.txt`  
 
 ### run web app in debug mode:
-`./manage.py runserver`
+`./manage.py runserver`  
+
+you can now visit your local medium site by typing localhost:8000 into your browser
