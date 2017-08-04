@@ -13,7 +13,9 @@ create virtualenv in medium repository:
 activate virtual environment:  
 
 * `source venv/bin/activate`
-install dependencies into your virtual environment  
+
+install dependencies into your virtual environment 
+ 
 * `pip install -r requirements.txt`
 ### run web app in debug mode:
 `./manage.py runserver`
