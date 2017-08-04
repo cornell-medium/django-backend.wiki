@@ -7,8 +7,8 @@ install virtualenv:
 
 create virtualenv in medium repository:  
 
-* `cd path/to/medium/backend`
-* `virtualenv venv`
+* `cd path/to/medium/backend  
+virtualenv venv`
 
 activate virtual environment:  
 
