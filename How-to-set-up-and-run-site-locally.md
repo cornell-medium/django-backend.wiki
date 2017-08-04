@@ -4,10 +4,12 @@
 install virtualenv:  
 
 * `pip install virtualenv`
+
 create virtualenv in medium repository:  
 
 * `cd path/to/medium/backend`
 * `virtualenv venv`
+
 activate virtual environment:  
 
 * `source venv/bin/activate`
