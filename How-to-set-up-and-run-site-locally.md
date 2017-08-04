@@ -1,9 +1,9 @@
 ### download repository from git:
 `git clone https://github.com/cornell-medium/django-backend>`
 ### set up virtual environment
-install virtualenv:
-* `pip install virtualenv`
-create virtualenv in medium repository:
+install virtualenv: 
+* `pip install virtualenv` 
+create virtualenv in medium repository: 
 * `cd path/to/medium/backend`
 * `virtualenv venv`
 activate virtual environment:
