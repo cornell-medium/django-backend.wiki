@@ -1,5 +1,9 @@
 ### download repository from git:
 `git clone https://github.com/cornell-medium/django-backend>`
+
+### Update the static submodule:
+` git submodule update --init --recursive`
+
 ### set up virtual environment
 install virtualenv:  
 
