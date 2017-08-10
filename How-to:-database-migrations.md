@@ -12,6 +12,6 @@ update/create database tables with:
 
 CAVEAT:
 
-Sometimes django fails to detect an app, so the above won't do anything. Simply run the previous commands followed by the app name in order to fix ie:
+Sometimes django fails to detect an app, so the above won't do anything. Simply run the previous commands followed by the app name in order to fix, ie:
 
 `python manage.py migrate <app name>`
